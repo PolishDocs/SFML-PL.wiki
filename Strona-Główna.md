@@ -12,23 +12,28 @@ Oto krótki przykład który pokazuje, jak prosty jest SFML:
 	int main()
 	{
 		// Tworzy główne okno
-		sf::RenderWindow window(sf::VideoMode(800, 600), "SFML window");
+		sf::RenderWindow window(sf::VideoMode(800, 600), "SFML window");  
+
 		// Wczytuje teksturę, którą ma wyświetlać sprajt
 		sf::Texture texture;
 		if (!texture.loadFromFile("cute_image.jpg"))
 			return EXIT_FAILURE;
-		sf::Sprite sprite(texture);
+		sf::Sprite sprite(texture);  
+
 		// Tworzymy tekst do wyświetlania
 		sf::Font font;
 		if (!font.loadFromFile("arial.ttf"))
 			return EXIT_FAILURE;
-		sf::Text text("Hello SFML", font, 50);
+		sf::Text text("Hello SFML", font, 50);  
+
 		// Wczytuje muzykę
 		sf::Music music;
 		if (!music.openFromFile("nice_music.ogg"))
-			return EXIT_FAILURE;
+			return EXIT_FAILURE;  
+
 		// Odtwarza muzykę
-		music.play();
+		music.play();  
+
 		// Początek głównej pętli
 		while (window.isOpen())
 		{
@@ -39,13 +44,17 @@ Oto krótki przykład który pokazuje, jak prosty jest SFML:
 				// Zamknięcie okna: wyjście
 				if (event.type == sf::Event::Closed)
 					window.close();
-			}
+			}  
+
 			// Czyści ekran
-			window.clear();
+			window.clear();  
+
 			// Rysuje sprajt
-			window.draw(sprite);
+			window.draw(sprite);  
+
 			// Rysuje tekst
-			window.draw(text);
+			window.draw(text);  
+
 			// Aktualizuje okno
 			window.display();
 		}
