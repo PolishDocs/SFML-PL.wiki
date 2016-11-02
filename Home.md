@@ -5,7 +5,7 @@ Witaj w (nie)oficjalnej dokumentacji SFML. Znajdziesz tutaj szczegółowy opis w
 Jeśli szukasz poradników, możesz odwiedzić oficjalną stronę [www.sfml-dev.org](http://www.sfml-dev.org/)
 
 ##Krótki przykład
-Oto krótki przykład który pokazuje, jak prosty jest SFML:
+Oto krótki przykład który ilustruje, jak prosty jest SFML:
 ```C++
 	#include <SFML/Audio.hpp>
 	#include <SFML/Graphics.hpp>
